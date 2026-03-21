@@ -4,7 +4,8 @@ Here you'll find some pre-made lists, just copy, paste them into the "multi" box
 
 Marvel Rivals Hero lists
 
-What Role:
+TITLE_What Role:
+
 Vanguard(Off)
 
 Duelist (Ranged)
@@ -17,7 +18,9 @@ Vanguard(Main)
 
 Strategist(Off)
 
-Vanguard:
+
+TITLE_Vanguard:
+
 Angela
 
 Bruce Banner
@@ -44,11 +47,12 @@ Thor
 
 Venom
 
-Duelist:
+
+TITLE_Duelist:
+
 Black Panther
 
 Black Widow
-
 
 Blade
 
@@ -97,7 +101,7 @@ Winter Soldier
 Wolverine
 
 
-Strategist:
+TITLE_Strategist:
 
 Adam Warlock
 
