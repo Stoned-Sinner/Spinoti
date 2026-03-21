@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Spin Wheel</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <h1>Spinnvill</h1>
+
+    <section class="wheel-section">
+      <div class="wheel-wrapper">
+        <div class="pointer"></div>
+        <canvas id="wheelCanvas" width="420" height="420"></canvas>
+      </div>
+    </section>
+
+    <div class="input-row">
+      <input id="optionInput" type="text" placeholder="Type one option..." />
+      <button id="addBtn">Add</button>
+    </div>
+
+    <div class="bulk-section">
+      <textarea id="bulkInput" placeholder="Paste multiple options here, one per line..."></textarea>
+      <button id="importBtn">Import List</button>
+    </div>
+
+    <label class="toggle-row">
+      <input id="removeWinnerToggle" type="checkbox" />
+      Remove winner after spin
+    </label>
+
+    <ul id="optionList"></ul>
+
+    <div class="button-row">
+      <button id="spinBtn">Spin</button>
+      <button id="clearBtn">Clear All</button>
+    </div>
+
+    <section class="preset-section">
+      <h2>Presets</h2>
+
+      <div class="input-row">
+        <input id="presetNameInput" type="text" placeholder="Preset name..." />
+        <button id="savePresetBtn">Save Preset</button>
+      </div>
+
+      <ul id="presetList"></ul>
+    </section>
+
+    <p id="statusText">Ready.</p>
+    <p id="result">Winner: —</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
