@@ -5,11 +5,17 @@ Here you'll find some pre-made lists, just copy, paste them into the "multi" box
 Marvel Rivals Hero lists
 
 What Role?
+
 Vanguard(Off)
+
 Duelist (Ranged)
+
 Strategist(Main)
+
 Duelist(Melee)
+
 Vanguard(Main)
+
 Strategist(Off)
 
 Vanguard:
